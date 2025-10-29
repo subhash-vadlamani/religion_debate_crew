@@ -1,0 +1,24 @@
+tasks:
+  round1_apologist:
+    description: >
+      Apologist presents argument defending Christianity.
+    agent: ApologistAgent
+    expected_output: >
+      Argument defending Christianity using logic and evidence (max 200 words).
+
+  round1_atheist:
+    description: >
+      Atheist rebuts Apologist's argument.
+    agent: AtheistAgent
+    context: [round1_apologist]
+    expected_output: >
+      Logical response pointing out flaws or inconsistencies.
+
+  round1_judge:
+    description: >
+      Judge evaluates both arguments.
+    agent: JudgeAgent
+    context: [round1_apologist, round1_atheist]
+    expected_output: >
+      Scores for Clarity, Logic, Evidence, and Persuasiveness (0–10 each)
+      and reasoning for each score.

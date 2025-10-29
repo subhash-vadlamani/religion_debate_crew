@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "title": "The God Delusion (Richard Dawkins)",
+        "url": "https://archive.org/details/thegoddelusionricharddawkins",
+        "license": "Fair Use (Educational/Research)",
+        "format": "PDF",
+        "category": "Modern Atheism",
+        "relevance": "Critiques arguments for God's existence and the compatibility of science and religion."
+    },
+    {
+        "id": 2,
+        "title": "Why I Am Not a Christian (Bertrand Russell, 1927)",
+        "url": "https://www.gutenberg.org/ebooks/44932",
+        "license": "Public Domain",
+        "format": "TXT",
+        "category": "Philosophy/Atheism",
+        "relevance": "Classic rational critique of Christian moral and metaphysical claims."
+    },
+    {
+        "id": 3,
+        "title": "Atheism: The Case Against God (George H. Smith, 1974)",
+        "url": "https://archive.org/details/atheismcaseagainstgodgeorgehsmith",
+        "license": "Fair Use (Educational/Research)",
+        "format": "PDF",
+        "category": "Philosophy/Theology",
+        "relevance": "Logical deconstruction of classical theistic arguments, including cosmological and moral proofs."
+    },
+    {
+        "id": 4,
+        "title": "The Portable Atheist: Essential Readings for the Nonbeliever (Christopher Hitchens, Ed.)",
+        "url": "https://archive.org/details/portableatheistessentialreadings",
+        "license": "Fair Use (Educational/Research)",
+        "format": "PDF",
+        "category": "Modern Atheism",
+        "relevance": "Anthology of philosophical and literary critiques of religion and faith."
+    },
+    {
+        "id": 5,
+        "title": "Dialogues Concerning Natural Religion (David Hume, 1779)",
+        "url": "https://www.gutenberg.org/ebooks/4583",
+        "license": "Public Domain",
+        "format": "TXT",
+        "category": "Philosophy/Theology",
+        "relevance": "Classical philosophical critique of the teleological argument for God."
+    },
+    {
+        "id": 6,
+        "title": "Critique of Pure Reason (Immanuel Kant, 1781)",
+        "url": "https://www.gutenberg.org/ebooks/4280",
+        "license": "Public Domain",
+        "format": "TXT",
+        "category": "Philosophy/Epistemology",
+        "relevance": "Challenges rational proofs for God's existence and examines limits of human reason."
+    },
+    {
+        "id": 7,
+        "title": "The Essence of Christianity (Ludwig Feuerbach, 1841)",
+        "url": "https://www.gutenberg.org/ebooks/12809",
+        "license": "Public Domain",
+        "format": "TXT",
+        "category": "Philosophy/Theology",
+        "relevance": "Argues that God is a projection of human ideals and consciousness."
+    },
+    {
+        "id": 8,
+        "title": "The Future of an Illusion (Sigmund Freud, 1927)",
+        "url": "https://archive.org/details/futureofillusion00freu",
+        "license": "Public Domain (USA)",
+        "format": "PDF",
+        "category": "Psychology/Religion",
+        "relevance": "Analyzes religion as a psychological coping mechanism rather than truth-based belief."
+    },
+    {
+        "id": 9,
+        "title": "God: The Failed Hypothesis (Victor J. Stenger, 2007)",
+        "url": "https://archive.org/details/godfailedhypothesis",
+        "license": "Fair Use (Educational/Research)",
+        "format": "PDF",
+        "category": "Science/Philosophy",
+        "relevance": "Uses scientific reasoning to argue that evidence does not support God's existence."
+    },
+    {
+        "id": 10,
+        "title": "Internet Encyclopedia of Philosophy – Problem of Evil",
+        "url": "https://iep.utm.edu/evil/",
+        "license": "CC BY-NC-SA",
+        "format": "HTML",
+        "category": "Academic/Philosophy",
+        "relevance": "Explores the logical and evidential arguments from evil against theism."
+    },
+    {
+        "id": 11,
+        "title": "Stanford Encyclopedia of Philosophy – Atheism and Agnosticism",
+        "url": "https://plato.stanford.edu/entries/atheism-agnosticism/",
+        "license": "CC BY-NC",
+        "format": "HTML",
+        "category": "Academic/Philosophy",
+        "relevance": "Provides rigorous philosophical framing of atheism and agnosticism."
+    },
+    {
+        "id": 12,
+        "title": "The Cambridge Companion to Atheism (Michael Martin, Ed.)",
+        "url": "https://archive.org/details/cambridgecompaniontoatheism",
+        "license": "Fair Use (Educational/Research)",
+        "format": "PDF",
+        "category": "Academic/Philosophy",
+        "relevance": "Comprehensive scholarly analysis of atheism's arguments and responses to theism."
+    }
+]

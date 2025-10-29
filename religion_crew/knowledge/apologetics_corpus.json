@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "title": "The Holy Bible (King James Version, 1611)",
+        "url": "https://www.gutenberg.org/ebooks/10",
+        "license": "Public Domain",
+        "format": "TXT",
+        "category": "Scripture",
+        "relevance": "Core Biblical text used in all Christian apologetics."
+    },
+    {
+        "id": 2,
+        "title": "Apocrypha (KJV Edition)",
+        "url": "https://www.gutenberg.org/ebooks/30",
+        "license": "Public Domain",
+        "format": "TXT",
+        "category": "Scripture",
+        "relevance": "Includes deuterocanonical writings used in early Christian teachings."
+    },
+    {
+        "id": 3,
+        "title": "Didache (Teaching of the Twelve Apostles)",
+        "url": "https://www.earlychristianwritings.com/text/didache-hoole.html",
+        "license": "Public Domain",
+        "format": "HTML",
+        "category": "Early Christian Writings",
+        "relevance": "Ethical and liturgical foundation of early Christianity."
+    },
+    {
+        "id": 4,
+        "title": "First Epistle of Clement to the Corinthians",
+        "url": "https://www.earlychristianwritings.com/text/1clement-hoole.html",
+        "license": "Public Domain",
+        "format": "HTML",
+        "category": "Early Christian Writings",
+        "relevance": "Illustrates apostolic succession and church order."
+    },
+    {
+        "id": 5,
+        "title": "Summa Theologica (Thomas Aquinas)",
+        "url": "https://www.newadvent.org/summa/",
+        "license": "Public Domain",
+        "format": "HTML",
+        "category": "Philosophy/Theology",
+        "relevance": "Foundation of scholastic Christian theology and philosophical apologetics."
+    },
+    {
+        "id": 6,
+        "title": "Natural Theology (William Paley, 1802)",
+        "url": "https://www.gutenberg.org/ebooks/24733",
+        "license": "Public Domain",
+        "format": "TXT",
+        "category": "Philosophy/Theology",
+        "relevance": "Classic teleological argument for God's existence."
+    },
+    {
+        "id": 7,
+        "title": "Confessions (Augustine of Hippo)",
+        "url": "https://www.gutenberg.org/ebooks/3296",
+        "license": "Public Domain",
+        "format": "TXT",
+        "category": "Philosophy/Theology",
+        "relevance": "Personal testimony and defense of Christian grace."
+    },
+    {
+        "id": 8,
+        "title": "Antiquities of the Jews (Book XVIII) - Flavius Josephus",
+        "url": "https://www.gutenberg.org/ebooks/2848",
+        "license": "Public Domain",
+        "format": "TXT",
+        "category": "Historical Sources",
+        "relevance": "Non-Christian reference to Jesus and early Christians."
+    },
+    {
+        "id": 9,
+        "title": "Tacitus \u2013 Annals (Book XV)",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078",
+        "license": "Public Domain",
+        "format": "XML",
+        "category": "Historical Sources",
+        "relevance": "Roman historian referencing Nero and early Christians."
+    },
+    {
+        "id": 10,
+        "title": "ReasonableFaith.org \u2013 Popular Writings (William Lane Craig)",
+        "url": "https://www.reasonablefaith.org/writings/popular-writings/",
+        "license": "Open Access (Non-commercial)",
+        "format": "HTML",
+        "category": "Modern Apologetics",
+        "relevance": "Modern defense of Christian theism and resurrection evidence."
+    },
+    {
+        "id": 11,
+        "title": "Gary Habermas \u2013 Resurrection Research Compilation",
+        "url": "https://www.garyhabermas.com",
+        "license": "Open Access (Educational Use)",
+        "format": "PDF",
+        "category": "Modern Apologetics",
+        "relevance": "Scholarly defense of Jesus' resurrection."
+    },
+    {
+        "id": 12,
+        "title": "Stanford Encyclopedia of Philosophy \u2013 Faith and Reason",
+        "url": "https://plato.stanford.edu/entries/faith-reason/",
+        "license": "CC BY-NC",
+        "format": "HTML",
+        "category": "Academic/Philosophy",
+        "relevance": "Scholarly discussion on the relation between faith and reason."
+    }
+]
